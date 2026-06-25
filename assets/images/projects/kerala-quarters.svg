@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ec4899;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f43f5e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="700" cy="80" r="100" fill="url(#grad2)"/>
+  <circle cx="100" cy="370" r="70" fill="url(#grad2)"/>
+  
+  <!-- Rocket/Launch icon -->
+  <g transform="translate(360, 140)">
+    <!-- Rocket body -->
+    <path d="M50 120 L50 40 Q50 20 70 20 Q90 20 90 40 L90 120 Z" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+    <!-- Rocket window -->
+    <circle cx="70" cy="60" r="12" fill="rgba(255,255,255,0.3)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+    <!-- Rocket fins -->
+    <path d="M50 100 L30 130 L50 120 Z" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+    <path d="M90 100 L110 130 L90 120 Z" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+    <!-- Launch flame -->
+    <path d="M55 130 Q70 160 85 130" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M60 130 Q70 150 80 130" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Brand name -->
+  <text x="400" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="white" text-anchor="middle" letter-spacing="2">KERALA QUARTERS</text>
+  
+  <!-- Stars -->
+  <circle cx="200" cy="100" r="3" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="600" cy="120" r="2" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="150" cy="200" r="2" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="650" cy="250" r="3" fill="rgba(255,255,255,0.5)"/>
+</svg>
